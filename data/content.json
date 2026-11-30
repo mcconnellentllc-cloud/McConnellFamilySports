@@ -176,6 +176,31 @@
   ],
   "personal": [
     {
+      "athlete": "family",
+      "type": "holidays",
+      "date": "2026-11-28",
+      "title": "Family Thanksgiving 2026 — Branding the Turkey",
+      "text": "Thanksgiving 2026, with Michigan–Ohio State on the TV: the M branding iron heated with the torch until it glowed, then everyone — big kids and little ones — took a turn putting the McConnell M on the turkey before it went in the fryer.",
+      "photos": [
+        { "src": "media/_family/holidays/thanksgiving-2026-01-heating-the-iron.jpg", "alt": "Heating the M branding iron with the torch, the game on behind" },
+        { "src": "media/_family/holidays/thanksgiving-2026-02-iron-glowing.jpg", "alt": "The torch flame wrapping the branding iron" },
+        { "src": "media/_family/holidays/thanksgiving-2026-03-everyone-at-the-counter.jpg", "alt": "Everyone lined up at the counter watching the iron heat" },
+        { "src": "media/_family/holidays/thanksgiving-2026-04-the-m-in-the-flame.jpg", "alt": "Close-up of the M in the blue flame" },
+        { "src": "media/_family/holidays/thanksgiving-2026-05-the-m-glowing-red.jpg", "alt": "The M glowing red, ready for the turkey" },
+        { "src": "media/_family/holidays/thanksgiving-2026-06-brand-on-the-first-turn.jpg", "alt": "The first brand going on, two hands on the iron" },
+        { "src": "media/_family/holidays/thanksgiving-2026-07-smoke-rolls-up.jpg", "alt": "Smoke rolling up as the brand sets" },
+        { "src": "media/_family/holidays/thanksgiving-2026-08-a-proud-couple.jpg", "alt": "A proud couple with the branded turkey" },
+        { "src": "media/_family/holidays/thanksgiving-2026-09-all-smiles.jpg", "alt": "All smiles behind the turkey" },
+        { "src": "media/_family/holidays/thanksgiving-2026-10-little-sister-takes-a-turn.jpg", "alt": "A younger cousin takes a turn with some help" },
+        { "src": "media/_family/holidays/thanksgiving-2026-11-smile-through-the-smoke.jpg", "alt": "Grinning through the smoke" },
+        { "src": "media/_family/holidays/thanksgiving-2026-12-two-sisters-on-the-iron.jpg", "alt": "Two sisters holding the iron together" },
+        { "src": "media/_family/holidays/thanksgiving-2026-13-two-sisters-grinning.jpg", "alt": "Two sisters grinning in the smoke" },
+        { "src": "media/_family/holidays/thanksgiving-2026-14-checking-the-mark.jpg", "alt": "Checking the mark on the turkey" },
+        { "src": "media/_family/holidays/thanksgiving-2026-15-the-m-on-the-breast.jpg", "alt": "The McConnell M burned into the turkey, ready for the fryer" },
+        { "src": "media/_family/holidays/thanksgiving-2026-16-one-more-turn.jpg", "alt": "One more turn on the iron" }
+      ]
+    },
+    {
       "athlete": "tayla",
       "type": "everyday",
       "year": "2026",
