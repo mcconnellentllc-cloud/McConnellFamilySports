@@ -3,6 +3,32 @@
   "intro": "",
   "recipes": [
     {
+      "title": "Grandma's Cherry Cheesecake",
+      "from": "GG",
+      "note": "Printed on a kitchen towel in GG's own words, signed in her handwriting: \"Love to all of you — GG.\"",
+      "photos": [
+        {
+          "src": "media/_recipes/grandmas-cherry-cheesecake-towel.jpg",
+          "alt": "The recipe printed on a flour-sack towel with a cherry drawing, signed 'Love to all of you — GG'"
+        }
+      ],
+      "ingredients": [
+        "Bottom crust: ½ cube (¼ cup) melted butter",
+        "Bottom crust: ¼ cup sugar",
+        "Bottom crust: graham crackers, crushed",
+        "Middle layer: 8 oz. sour cream",
+        "Middle layer: 8 oz. cream cheese",
+        "Middle layer: 8 oz. Cool Whip",
+        "Middle layer: vanilla and ½ cup sugar",
+        "Top layer: cherry pie filling or thickened cherries"
+      ],
+      "steps": [
+        "Bottom crust: mix the melted butter, sugar and crushed graham crackers, and press into the pan.",
+        "Middle layer: blend the sour cream, cream cheese, Cool Whip, vanilla and sugar, and spread over the crust.",
+        "Top layer: spread pie filling or thickened cherries on top."
+      ]
+    },
+    {
       "title": "Grinch Spaghetti",
       "from": "Mommy Needs A Recipe!! on Facebook",
       "serves": "4–6",
