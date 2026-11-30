@@ -85,6 +85,17 @@
   },
   "academics": [
     {
+      "athlete": "gradyn",
+      "date": "2026-11-30",
+      "school": "University of Northwestern Ohio",
+      "grade": "High Performance Technology",
+      "honors": ["Accepted"],
+      "notes": "Gradyn was accepted to the University of Northwestern Ohio in Lima, Ohio, for the High Performance Technology program, starting with the August 2027 session.",
+      "photo": "media/_memories/gradyn-unoh-acceptance-2026.jpg",
+      "photoAlt": "Gradyn's acceptance letter from the University of Northwestern Ohio",
+      "card": false
+    },
+    {
       "athlete": "gage",
       "year": "2025",
       "school": "Fort Hays State University",
@@ -175,6 +186,16 @@
     }
   ],
   "personal": [
+    {
+      "athlete": "gradyn",
+      "type": "everyday",
+      "date": "2026-11-29",
+      "title": "Black Hat and a Pine Tree",
+      "text": "Gradyn in his black hat, leaning on the old pine by the corral.",
+      "photos": [
+        { "src": "media/_memories/gradyn-portrait-2026.jpg", "alt": "Gradyn in a black cowboy hat leaning on a pine branch by the corral" }
+      ]
+    },
     {
       "athlete": "family",
       "type": "holidays",
